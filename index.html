@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Pulso</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div><span class="label">Puntaje</span> <span id="score">0</span></div>
+    <div><span class="label">Oleada</span> <span id="wave">1</span></div>
+    <div id="lives"></div>
+  </div>
+
+  <div id="dash-meter"><div id="dash-fill"></div></div>
+  <button id="dash-btn" aria-label="Impulso">⚡</button>
+
+  <div id="overlay" class="screen">
+    <h1>PULSO</h1>
+    <p class="sub">Sobrevive al enjambre</p>
+    <div class="controls">
+      <p><b>Mover:</b> WASD o flechas</p>
+      <p><b>Apuntar y disparar:</b> mouse (mantén el clic)</p>
+      <p><b>Impulso:</b> barra espaciadora (destruye lo que toques)</p>
+      <p><b>Pausa:</b> P o Esc</p>
+      <p class="touch-hint"><b>Celular:</b> arrastra para moverte; el disparo es automático</p>
+    </div>
+    <button id="start-btn">Jugar</button>
+    <p id="best-line" class="best"></p>
+  </div>
+  <div id="pause" class="screen hidden">
+    <h1>Pausa</h1>
+    <button id="resume-btn">Continuar</button>
+  </div>
+  <div id="gameover" class="screen hidden">
+    <h1>Fin del juego</h1>
+    <p class="big" id="final-score">0</p>
+    <p id="final-best" class="best"></p>
+    <button id="restart-btn">Jugar otra vez</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
